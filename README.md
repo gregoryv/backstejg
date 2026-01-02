@@ -1,3 +1,5 @@
+ARCHIVED! Moved to https://sogvin.com/backstejg
+
 # backstejg
 
 go library for interacting with [stejg](http://stejg.7de.se)
